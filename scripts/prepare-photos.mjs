@@ -5,7 +5,6 @@ import sharp from 'sharp';
 const root = process.cwd();
 const productSlugs = [
   'rover-idpa-belt',
-  'rover-uspsa-belt',
   'astro-magazine-pouch',
   'gromit-magnet-attachment',
 ];

@@ -79,7 +79,6 @@ Edit `src/content/site/builds.json`.
 1. Copy JPEG, PNG, WebP, or AVIF originals into the matching category inside `edit/customer-build-photos/`:
 
    - `rover-idpa-belt/`
-   - `rover-uspsa-belt/`
    - `astro-magazine-pouch/`
    - `gromit-magnet-attachment/`
    - `one-offs-custom-requests/`

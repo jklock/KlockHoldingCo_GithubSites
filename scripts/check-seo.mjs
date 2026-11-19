@@ -8,7 +8,6 @@ const indexedPages = [
   'gear/index.html',
   'products/index.html',
   'products/rover-idpa-belt/index.html',
-  'products/rover-uspsa-belt/index.html',
   'products/astro-magazine-pouch/index.html',
   'products/gromit-magnet-attachment/index.html',
 ];
