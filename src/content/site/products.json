@@ -13,7 +13,7 @@
       "slug": "rover-idpa-belt",
       "name": "The R.O.V.E.R. IDPA Competition Belt",
       "summary": "A custom-built 1.5-inch 3D-printed gun belt for IDPA shooters.",
-      "description": "The R.O.V.E.R. IDPA Competition Belt is a custom-built 1.5-inch 3D-printed gun belt designed for IDPA shooters. It is a single belt with no Velcro and is not an inner/outer belt system. It conforms to the 2026 IDPA rulebook. The belt combines PETG-GF, steel-pin-linked hinged sections with flexible high-strength TPU sections. That combination stays comfortable while providing a rigid platform for a holster, magazine pouches, and other accessories. An M2 ratcheting closure lets you set and release belt tension quickly. Sections can be added, removed, or replaced individually for sizing, maintenance, and repair. Multiple hinge sizes let you tune attachment fit, including Kore and Tek-Lok attachments, without sections that bind. The flexible sections prevent cracked links and improve comfort. The belt works well with OWB setups and can also work with AIWB setups. The current design reflects multiple revisions and real-world IDPA use. My personal belt has been used for approximately two seasons without a broken or cracked link, walking pin, or measurable hinge wear. R.O.V.E.R. belts are also in use by active competitors with different waist sizes, body types, and equipment configurations.",
+      "description": "The R.O.V.E.R. IDPA Competition Belt is a custom-built 1.5-inch 3D-printed gun belt designed for IDPA shooters. It is a single belt with no Velcro and is not an inner/outer belt system. It conforms to the 2026 IDPA rulebook. PETG-GF hinged sections and flexible high-strength TPU links provide a rigid platform for a holster, magazine pouches, and other accessories while staying comfortable. An M2 ratcheting closure lets you set and release belt tension quickly. Sections can be added, removed, or replaced individually for sizing, maintenance, and repair. Multiple hinge sizes let you tune attachment fit, including Kore and Tek-Lok attachments, without sections that bind. The belt works well with OWB setups and can also work with AIWB setups.\n\nThe current design reflects multiple revisions and real-world IDPA use. My personal belt has been used for approximately two seasons without a broken or cracked link, walking pin, or measurable hinge wear. R.O.V.E.R. belts are also in use by active competitors with different waist sizes, body types, and equipment configurations.",
       "photoAlt": "ROVER IDPA Belt by Klock Holding Co.",
       "benefits": [
         "Hinged links conform around your waist instead of acting like one rigid hoop.",
@@ -27,13 +27,11 @@
         ["Belt width", "1.5 inches"],
         [
           "Construction",
-          "Printed articulated links joined with M2 × 35 mm spring pins"
+          "PETG-GF hinged sections with flexible high-strength TPU links"
         ],
         ["Mounting", "Built around Tek-Lok connectors"],
-        [
-          "Link material",
-          "High-strength polymer blend, selected for resistance to temperature, humidity, and impact"
-        ],
+        ["Pins", "M2 steel spring pins"],
+        ["Fasteners", "M4 × 6 mm barrel screws"],
         ["Link sizes", "Standard links plus a 0.75 link for fine fit"],
         ["Closure", "M2 ratcheting belt kit"],
         ["Inner belt", "None. R.O.V.E.R. is a standalone belt"],

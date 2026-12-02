@@ -22,6 +22,7 @@ const productPhotos = Object.entries(productModules)
   .filter(([path]) => path.includes(`/${product.slug}/`))
   .sort(([left], [right]) => left.localeCompare(right))
   .map(([, item]) => item.default);
+const descriptionParagraphs = product.description.split('\n\n');
 const structuredData = {
   '@type': 'Product',
   name: product.name,
@@ -102,9 +103,11 @@ const structuredData = {
       <div class="shell details">
         <div>
           <h2>What it is</h2>
-          <p class="description">
-            <InlineText text={product.description} />
-          </p>
+          {descriptionParagraphs.map((paragraph) => (
+            <p class="description">
+              <InlineText text={paragraph} />
+            </p>
+          ))}
         </div>
         {product.specifications.length > 0 && (
           <div>
@@ -197,6 +200,7 @@ const structuredData = {
     margin-bottom: 1rem;
   }
   .description {
+    margin: 0 0 1rem;
     color: var(--muted);
     font-size: 1.08rem;
   }
